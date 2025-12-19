@@ -1,0 +1,32 @@
+streamlit
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-ollama
+faiss-cpu
+pypdf
+numpy
+sentence-transformers
+chromadb
+
+# --- Core LangChain packages (2024–2025 structure) ---
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-ollama
+
+# --- Vector Store ---
+chromadb
+
+# --- PDF Processing ---
+pypdf
+
+# --- Tokenization (recommended by LangChain) ---
+tiktoken
+
+# --- UI Framework ---
+streamlit
+
+# --- Utilities ---
+python-dotenv
